@@ -15,48 +15,48 @@ sqa_criteria:
     repos:
       github.com/cessda/cessda.pilot-node.tests git:
         commands:
-        - /usr/bin/env sh .sqa/script.vermilion_plucky_sphinx.sh
-        container: qc.acc_blush_honest_gibbon
+        - /usr/bin/env sh .sqa/script.cobalt_brilliant_finch.sh
+        container: qc.acc_champagne_serene_roadrunner
   QC.Doc:
     repos:
       github.com/cessda/cessda.pilot-node.tests find_doc_files.py:
         commands:
-        - /usr/bin/env sh .sqa/script.royal_affectionate_dhole.sh
-        container: qc.doc_carmine_quirky_llama
+        - /usr/bin/env sh .sqa/script.raspberry_resourceful_butterfly.sh
+        container: qc.doc_avocado_helpful_dingo
       github.com/cessda/cessda.pilot-node.tests git:
         commands:
-        - /usr/bin/env sh .sqa/script.silver_compassionate_hawk.sh
-        container: qc.doc_fuchsia_fearless_tarantula
+        - /usr/bin/env sh .sqa/script.wheat_empathetic_opossum.sh
+        container: qc.doc_porcelain_outgoing_nymph
       github.com/cessda/cessda.pilot-node.tests markdownlint:
         commands:
-        - /usr/bin/env sh .sqa/script.seafoam_innocent_octopus.sh
-        container: qc.doc_plum_empathetic_ocelot
+        - /usr/bin/env sh .sqa/script.espresso_intuitive_dragonfly.sh
+        container: qc.doc_fuchsia_mischievous_hare
   QC.Lic:
     repos:
       github.com/cessda/cessda.pilot-node.tests licensee:
         commands:
-        - /usr/bin/env sh .sqa/script.glacier_nurturing_okapi.sh
-        container: qc.lic_teal_goofy_stingray
+        - /usr/bin/env sh .sqa/script.glacier_reliable_wolf.sh
+        container: qc.lic_mustard_shy_hedgehog
   QC.Met:
     repos:
       github.com/cessda/cessda.pilot-node.tests cff-converter-python:
         commands:
-        - /usr/bin/env sh .sqa/script.tundra_impulsive_jaguar.sh
-        container: qc.met_incarnadine_content_beaver
+        - /usr/bin/env sh .sqa/script.lapis_amiable_gerbil.sh
+        container: qc.met_bronze_industrious_shark
   QC.Sty:
     repos:
       github.com/cessda/cessda.pilot-node.tests checkstyle:
         commands:
-        - /usr/bin/env sh .sqa/script.saffron_energetic_falcon.sh
-        container: qc.sty_pineapple_sociable_llama
+        - /usr/bin/env sh .sqa/script.watermelon_spirited_bear.sh
+        container: qc.sty_denim_amused_condor
       github.com/cessda/cessda.pilot-node.tests jsonlint:
         commands:
-        - /usr/bin/env sh .sqa/script.banana_creative_squirrel.sh
-        container: qc.sty_cerulean_hopeful_bullfrog
+        - /usr/bin/env sh .sqa/script.beige_peaceful_crocodile.sh
+        container: qc.sty_smoke_kind_caribou
   QC.Ver:
     repos:
       github.com/cessda/cessda.pilot-node.tests get_git_tags.py:
         commands:
-        - /usr/bin/env sh .sqa/script.flint_zany_wolverine.sh
-        container: qc.ver_dusk_organized_tarantula
+        - /usr/bin/env sh .sqa/script.claret_careful_gecko.sh
+        container: qc.ver_ebony_nurturing_porpoise
 timeout: 5400
